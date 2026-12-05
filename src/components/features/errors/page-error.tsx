@@ -67,7 +67,7 @@ export const PageError = (props: PropsInterface) => {
                   {t('error.code', { code: error.code })}
                 </Typography>
               </div>
-              {error.message && "HI" && (
+              {error.message && (
                 <div className={classes.content}>
                   <Typography variant="h4">{error.message}</Typography>
                 </div>
