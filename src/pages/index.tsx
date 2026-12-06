@@ -26,14 +26,14 @@ export const getServerSideProps = async ({ locale, query }: NextPageContext) => 
         useCtfPageQuery.getKey({ slug: 'home', locale, preview }),
         useCtfPageQuery.fetcher({ slug: 'home', locale, preview }),
       ),
-      queryClient.prefetchQuery(
-        useCtfNavigationQuery.getKey({ locale, preview }),
-        useCtfNavigationQuery.fetcher({ locale, preview }),
-      ),
-      queryClient.prefetchQuery(
-        useCtfFooterQuery.getKey({ locale, preview }),
-        useCtfFooterQuery.fetcher({ locale, preview }),
-      ),
+      // queryClient.prefetchQuery(
+      //   useCtfNavigationQuery.getKey({ locale, preview }),
+      //   useCtfNavigationQuery.fetcher({ locale, preview }),
+      // ),
+      // queryClient.prefetchQuery(
+      //   useCtfFooterQuery.getKey({ locale, preview }),
+      //   useCtfFooterQuery.fetcher({ locale, preview }),
+      // ),
     ];
 
     // Dynamic queries
