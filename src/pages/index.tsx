@@ -55,7 +55,9 @@ export const getServerSideProps = async ({ locale, query }: NextPageContext) => 
         dehydratedState: dehydrate(queryClient),
       },
     };
-  } catch {
+  //} catch {
+  } catch (error) {
+    console.error("An error occurred:", error.message);
     return {
       notFound: true,
     };
