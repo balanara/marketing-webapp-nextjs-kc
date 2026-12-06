@@ -38,14 +38,14 @@ export const getServerSideProps = async ({ locale, params, query }: CustomNextPa
         useCtfPageQuery.getKey({ slug, locale, preview }),
         useCtfPageQuery.fetcher({ slug, locale, preview }),
       ),
-      queryClient.prefetchQuery(
-        useCtfNavigationQuery.getKey({ locale, preview }),
-        useCtfNavigationQuery.fetcher({ locale, preview }),
-      ),
-      queryClient.prefetchQuery(
-        useCtfFooterQuery.getKey({ locale, preview }),
-        useCtfFooterQuery.fetcher({ locale, preview }),
-      ),
+      // queryClient.prefetchQuery(
+      //   useCtfNavigationQuery.getKey({ locale, preview }),
+      //   useCtfNavigationQuery.fetcher({ locale, preview }),
+      // ),
+      // queryClient.prefetchQuery(
+      //   useCtfFooterQuery.getKey({ locale, preview }),
+      //   useCtfFooterQuery.fetcher({ locale, preview }),
+      // ),
     ];
     // Dynamic queries
     const pageData = await useCtfPageQuery.fetcher({ slug, locale, preview })();
