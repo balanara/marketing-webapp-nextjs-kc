@@ -57,7 +57,7 @@ export const getServerSideProps = async ({ locale, query }: NextPageContext) => 
     };
   //} catch {
   } catch (error) {
-    console.error("An error occurred:", error.message);
+    console.error("An error occurred:", error);
     return {
       notFound: true,
     };
