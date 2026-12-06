@@ -14,6 +14,8 @@ const LangPage: NextPage = () => {
 
 export const getServerSideProps = async ({ locale, query }: NextPageContext) => {
   const preview = Boolean(query.preview);
+  console.log("locale : ", locale);
+  console.log("query : ", query);
 
   try {
     const queryClient = new QueryClient();
