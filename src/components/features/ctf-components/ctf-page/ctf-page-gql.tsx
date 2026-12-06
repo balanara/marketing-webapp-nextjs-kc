@@ -16,8 +16,11 @@ interface Props {
 
 const CtfPageGgl = ({ slug: slugFromProps }: Props) => {
   const slug = !slugFromProps || slugFromProps === '/' ? 'home' : slugFromProps;
+  console.log(slugFromProps);
 
   const { previewActive, locale } = useContentfulContext();
+  console.log(locale);
+  console.log(previewActive);
 
   const { isLoading, data } = useCtfPageQuery({
     slug,
