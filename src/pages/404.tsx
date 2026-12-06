@@ -13,14 +13,14 @@ const ErrorPage404 = () => {
 export const getStaticProps: GetStaticProps = async ({ locale }) => {
   const queryClient = new QueryClient();
 
-  await queryClient.prefetchQuery(
-    useCtfNavigationQuery.getKey({ locale, preview: false }),
-    useCtfNavigationQuery.fetcher({ locale, preview: false }),
-  );
-  await queryClient.prefetchQuery(
-    useCtfFooterQuery.getKey({ locale, preview: false }),
-    useCtfFooterQuery.fetcher({ locale, preview: false }),
-  );
+  // await queryClient.prefetchQuery(
+  //   useCtfNavigationQuery.getKey({ locale, preview: false }),
+  //   useCtfNavigationQuery.fetcher({ locale, preview: false }),
+  // );
+  // await queryClient.prefetchQuery(
+  //   useCtfFooterQuery.getKey({ locale, preview: false }),
+  //   useCtfFooterQuery.fetcher({ locale, preview: false }),
+  // );
 
   return {
     props: {
