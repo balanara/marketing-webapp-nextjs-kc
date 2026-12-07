@@ -1,4 +1,3 @@
 {
-  "$NEXT_PUBLIC_BASE_URL": "https://marketing-webapp-nextjs-kc.vercel.app/",
-  "buildCommand": "yarn build"
+  "buildCommand": "NEXT_PUBLIC_BASE_URL=https://marketing-webapp-nextjs-kc.vercel.app/ yarn build"
 }
