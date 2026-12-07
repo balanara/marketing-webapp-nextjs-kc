@@ -10,7 +10,7 @@ import { prefetchPromiseArr } from '@src/lib/prefetch-promise-array';
 
 const SearchPage: NextPage = () => {
   console.log("Search");
-  return "<div>Hiiii</div>";
+  return <div>Hiiii</div>;
   //return <CtfPageGgl slug="/" />;
 };
 
